@@ -1,0 +1,213 @@
+.seprate {
+	margin: 5px !important;
+}
+
+.custom_container {
+	align-content: center !important;
+	padding-left: 12% !important;
+}
+
+.form-input .label {
+	font-size: 16px !important;
+}
+
+.textboxCustom {
+	margin: 10px !important;
+	width: 100% !important;
+}
+
+.activeButton {
+	margin-left: 25%;
+}
+
+.bf-light {
+	background-color: #e9ecef75 !important;
+}
+
+.p-2 {
+	padding: 0.6rem !important;
+}
+
+.card {
+	margin-top: 16px;
+}
+
+.customButton {
+	background-color: rgba(0, 0, 0, 0.18) !important;
+}
+
+.active {
+	background-color: #007bff1e !important;
+}
+
+p {
+	color: #999;
+}
+
+h3 {
+	color: #3C4858;
+}
+
+
+#customComment{
+	top: 94px;
+    position: absolute;
+    width: 24%;
+    right: 1%;
+	height: 76%;
+	overflow: auto;
+}
+
+#fbaLink,#totalFba{
+	top: -64px;
+}
+
+
+@media only screen and (device-width : 375px) and (device-height : 812px) and (-webkit-device-pixel-ratio : 3) {
+	/* .container {
+		width: 411px !important;
+	} */
+
+	.custom_container {
+		align-content: center !important;
+		padding-left: 0% !important;
+	}
+
+	.p-2 {
+		width: 110px !important;
+	}
+
+	.seprate {
+		margin: 0px !important;
+	}
+	
+	#customComment{
+		position: inherit;
+		height: 76%;
+		width: 100%;
+	}
+}
+
+@media only screen and (device-width : 412px) and (device-height : 732px) {
+	/* .container {
+		width: 411px !important;
+	} */
+
+	.custom_container {
+		align-content: center !important;
+		padding-left: 0% !important;
+	}
+
+	.p-2 {
+		width: 110px !important;
+	}
+
+	.seprate {
+		margin: 0px !important;
+	}
+	#customComment{
+		position: inherit;
+		height: 76%;
+		width: 100%;
+	}
+}
+
+@media only screen and (device-width : 360px) and (device-height : 640px) {
+	/* .container {
+		width: 411px !important;
+	} */
+
+	.custom_container {
+		align-content: center !important;
+		padding-left: 0% !important;
+	}
+
+	.p-2 {
+		width: 110px !important;
+	}
+
+	.seprate {
+		margin: 0px !important;
+	}
+	#customComment{
+		position: inherit;
+		height: 76%;
+		width: 100%;
+	}
+}
+
+
+@media only screen and (device-width : 375px) and (device-height : 667px) and (-webkit-device-pixel-ratio : 2) {
+	/* .container {
+		width: 411px !important;
+	} */
+
+	.custom_container {
+		align-content: center !important;
+		padding-left: 0% !important;
+	}
+	
+	.p-2 {
+		width: 110px !important;
+	}
+
+	.seprate {
+		margin: 0px !important;
+	}
+
+	#customComment{
+		position: inherit;
+		height: 76%;
+		width: 100%;
+	}
+
+}
+
+@media only screen and (device-width : 414px) and (device-height : 736px) and (-webkit-device-pixel-ratio : 3) {
+	/* .container {
+		width: 411px !important;
+	} */
+
+	.custom_container {
+		align-content: center !important;
+		padding-left: 0% !important;
+	}
+	
+	.seprate {
+		margin: 0px !important;
+	}
+
+	.p-2 {
+		width: 110px !important;
+	}
+	#customComment{
+		position: inherit;
+		height: 76%;
+		width: 100%;
+	}
+}
+
+@media only screen and (min-device-width : 410px) and (max-device-height : 896px) and (-webkit-device-pixel-ratio : 3) {
+	/* .container {
+		width: 411px !important;
+	} */
+
+	.custom_container {
+		align-content: center !important;
+		padding-left: 0% !important;
+	}
+	
+	.seprate {
+		margin: 0px !important;
+	}
+
+	.p-2 {
+		width: 110px !important;
+	}
+
+	#customComment{
+		position: inherit;
+		height: 76%;
+		width: 100%;
+	}
+}
