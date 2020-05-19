@@ -3,7 +3,7 @@ import FileSaver from 'file-saver'
 
 const axios = require('axios');
 let isAbsoluteURLRegex = /^(?:\w+:)\/\//;
-const API_URL = 'http://localhost:8081/'
+const API_URL = 'https://master.dqj7mi66azprv.amplifyapp.com/'
 
 axios.interceptors.request.use(function (config) {
     if (!isAbsoluteURLRegex.test(config.url)) {
