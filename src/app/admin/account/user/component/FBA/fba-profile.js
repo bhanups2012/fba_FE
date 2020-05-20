@@ -139,8 +139,8 @@ class FbaProfile extends Component {
                   <p className={classes.cardCategory}>Your FBA Link</p>
                   <p className={classes.cardTitle}>
                     {this.props.user &&
-                      <a href={"https://master.d9tjyfmsw599r.amplifyapp.com/" + this.props.user.name + "/" + charReplaceSlaseToStar(url)} className="comments-link" target="_blank">
-                        {"https://master.d9tjyfmsw599r.amplifyapp.com/" + charReplaceSlaseToStar(url)}
+                      <a href={"https://master.dcg0lxjpr2vzx.amplifyapp.com/" + this.props.user.name + "/" + charReplaceSlaseToStar(url)} className="comments-link" target="_blank">
+                        {"https://master.dcg0lxjpr2vzx.amplifyapp.com/" + charReplaceSlaseToStar(url)}
                       </a>
                     }
                   </p>
