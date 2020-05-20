@@ -3,7 +3,7 @@ import FileSaver from 'file-saver'
 
 const axios = require('axios');
 let isAbsoluteURLRegex = /^(?:\w+:)\/\//;
-const API_URL = '3.23.190.231'
+const API_URL = 'http://3.23.190.231/'
 
 axios.interceptors.request.use(function (config) {
     if (!isAbsoluteURLRegex.test(config.url)) {
