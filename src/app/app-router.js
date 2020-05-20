@@ -50,6 +50,7 @@ export const AppRouter = ({user}) => {
                  
                 <Route>
                     <Route exact path="/"  component={()=>getUserHome(user)} />
+                    <Route exact path="/index.html"  component={()=>getUserHome(user)} />
                     <Route  path="/about" component={()=> <About user={user}/>} />         
                     <Route  path="/blogs" component={()=> <BlogComponent user={user}/>} />
                     { user !== undefined && !user && <Redirect to='/login' /> }

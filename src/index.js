@@ -10,6 +10,7 @@ import App from "./app/app";
 // const store = createStore(rootReducer, applyMiddleware(thunk));
 
 ReactDOM.render(
+  
   <Provider store={store}>
    <App />
   </Provider>,

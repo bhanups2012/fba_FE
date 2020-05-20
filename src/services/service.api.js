@@ -3,7 +3,7 @@ import FileSaver from 'file-saver'
 
 const axios = require('axios');
 let isAbsoluteURLRegex = /^(?:\w+:)\/\//;
-const API_URL = 'http://beta6app.eba-udq3azue.us-east-2.elasticbeanstalk.com/'
+const API_URL = '3.23.190.231'
 
 axios.interceptors.request.use(function (config) {
     if (!isAbsoluteURLRegex.test(config.url)) {
@@ -40,7 +40,8 @@ export const authHeader = (params, header) => {
         headers: header ? header : {},
         params: params,
         "Content-Type": "application/json",
-        "Access-Control-Allow-Origin": "*"
+        "Access-Control-Allow-Origin": "*",
+        "Content-Security-Policy":"upgrade-insecure-requests"
     };
     var hours = 1;
     var setupTime = localStorage.getItem('setupTime');

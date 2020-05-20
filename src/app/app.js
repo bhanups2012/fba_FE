@@ -31,7 +31,7 @@ class App extends Component {
     render() {
         return (
             <React.Fragment>
-
+                <meta httpEquiv="Content-Security-Policy" content="upgrade-insecure-requests" />
                 <PreLoader loading={this.props.loading} loadingStyle={"fade-in"} >
                     <React.Fragment>
                         <AppRouter user={this.props.user} />
